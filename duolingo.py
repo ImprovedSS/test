@@ -1,1 +1,1 @@
-print("duolingo")
+print("duolingo.")
