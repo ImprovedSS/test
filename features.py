@@ -3,3 +3,5 @@ def goodMorning():
 
 def abubu():
     print("abubu\n")
+def fazueli():
+    print(f"Você fez o L {input("Quantas vezes você acreditou em promessa de gringo?")} vez(es)!")
